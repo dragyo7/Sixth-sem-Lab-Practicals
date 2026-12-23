@@ -23,3 +23,7 @@ The runnable Java programs from the same semester are in [Java-programs-6th-sem]
 ## Author
 
 [Abhyudaya Aware](https://github.com/dragyo7) · Computer Engineering, SVPCET Nagpur
+
+## License
+
+[MIT](LICENSE)
